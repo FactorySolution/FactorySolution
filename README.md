@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm André Luiz de Oliveira
 
-<!--
-**FactorySolution/FactorySolution** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Software Engineer focused on enterprise systems, legacy modernization, and practical applications of AI in software engineering.
 
-Here are some ideas to get you started:
+## What I work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Delphi / Object Pascal, C# / .NET, ASP.NET Core, and Blazor
+- Enterprise ERP architecture, integration, and relational databases
+- Technical leadership, engineering automation, and developer productivity
+- AI-assisted development, agentic workflows, and context engineering
+
+I have over 14 years of software engineering experience and more than five years working with international engineering teams. I hold postgraduate qualifications in Web and Mobile Development, Data Engineering and Generative AI, and Artificial Intelligence and Machine Learning.
+
+## Engineering portfolio
+
+I document selected engineering challenges, architectural decisions, and lessons learned in my [Engineering Portfolio](https://github.com/FactorySolution/engineering-portfolio).
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/andre-luiz-oliveira/)
